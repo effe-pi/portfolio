@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Frédéric Prost – Technical Director – Shipped Projects</title>
+<meta name="description" content="Frédéric Prost, Technical Director with more than 20 years in video games and real-time 3D. Shipped projects on PC, console and mobile."/>
+<meta property="og:title" content="Frédéric Prost – Technical Director · CTO · VP Engineering"/>
+<meta property="og:description" content="More than 20 years in video games and real-time 3D. Shipped projects on PC, console and mobile."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://effe-pi.github.io/portfolio/"/>
+<meta property="og:image" content="https://effe-pi.github.io/portfolio/img/the-watch.jpg"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #0d0d0d;
+    --surface: #161616;
+    --accent: #c8f060;
+    --text: #f0ede6;
+    --soft: #b9b6ae;
+    --muted: #8a8a8a;
+    --border: #262626;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+    padding: 60px 40px;
+    line-height: 1.55;
+  }
+
+  .wrap {
+    max-width: 1240px;
+    margin: 0 auto;
+  }
+
+  .label {
+    font-family: 'Syne', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+
+  /* ---------- intro ---------- */
+
+  header {
+    margin-bottom: 56px;
+  }
+
+  h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    font-weight: 800;
+    line-height: 1;
+    color: var(--text);
+  }
+
+  h1 span {
+    color: var(--accent);
+  }
+
+  .headline {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(0.95rem, 1.6vw, 1.15rem);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-top: 18px;
+  }
+
+  .profile {
+    max-width: 62ch;
+    margin-top: 22px;
+    font-size: 1.05rem;
+    font-weight: 300;
+    color: var(--soft);
+  }
+
+  .contact {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 22px;
+    margin-top: 28px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--accent);
+    text-decoration: none;
+    letter-spacing: 0.05em;
+    border: 1px solid var(--accent);
+    padding: 7px 14px;
+    width: fit-content;
+    transition: background 0.2s, color 0.2s;
+  }
+
+  .btn:hover,
+  .btn:focus-visible {
+    background: var(--accent);
+    color: #0d0d0d;
+  }
+
+  .btn svg {
+    flex-shrink: 0;
+  }
+
+  /* ---------- key figures ---------- */
+
+  .figures {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 2px;
+    margin-bottom: 72px;
+    list-style: none;
+  }
+
+  .figures li {
+    background: var(--surface);
+    padding: 22px 20px;
+  }
+
+  .figures strong {
+    display: block;
+    font-family: 'Syne', sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--accent);
+    margin-bottom: 6px;
+  }
+
+  .figures span {
+    font-size: 13px;
+    color: var(--soft);
+  }
+
+  /* ---------- projects ---------- */
+
+  h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 28px;
+  }
+
+  h2 span {
+    color: var(--accent);
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 2px;
+  }
+
+  .card {
+    background: var(--surface);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .thumb {
+    overflow: hidden;
+    aspect-ratio: 16/9;
+    background: #000;
+  }
+
+  .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .card:hover .thumb img {
+    transform: scale(1.05);
+  }
+
+  .body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 22px 20px 24px;
+  }
+
+  .meta {
+    font-family: 'Syne', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+
+  .project-name {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #fff;
+  }
+
+  .role {
+    font-size: 13px;
+    color: var(--accent);
+    margin-top: 4px;
+  }
+
+  .desc {
+    font-size: 14px;
+    font-weight: 300;
+    color: var(--soft);
+    margin-top: 14px;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    list-style: none;
+    margin: 16px 0 20px;
+  }
+
+  .tags li {
+    font-size: 11px;
+    color: var(--soft);
+    border: 1px solid var(--border);
+    padding: 3px 8px;
+  }
+
+  .card .btn {
+    margin-top: auto;
+  }
+
+  /* ---------- also built (no images) ---------- */
+
+  .more {
+    margin-top: 72px;
+  }
+
+  .more .grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+
+  .status {
+    display: inline-block;
+    font-family: 'Syne', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    border: 1px solid var(--border);
+    padding: 2px 7px;
+    margin-left: 8px;
+    vertical-align: middle;
+  }
+
+  .tags.last {
+    margin-bottom: 0;
+  }
+
+  /* ---------- recommendations ---------- */
+
+  .quotes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2px;
+  }
+
+  .quotes figure {
+    background: var(--surface);
+    padding: 26px 22px;
+    display: flex;
+    flex-direction: column;
+    border-top: 2px solid var(--accent);
+  }
+
+  .quotes blockquote {
+    font-size: 15px;
+    font-weight: 300;
+    color: var(--text);
+  }
+
+  .quotes blockquote p + p {
+    margin-top: 10px;
+  }
+
+  .quotes figcaption {
+    margin-top: auto;
+    padding-top: 20px;
+    font-size: 13px;
+    color: var(--soft);
+  }
+
+  .quotes figcaption strong {
+    display: block;
+    font-family: 'Syne', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+  }
+
+  .quotes .note {
+    display: block;
+    margin-top: 4px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  footer {
+    margin-top: 48px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  @media (max-width: 600px) {
+    body { padding: 40px 20px; }
+    .grid { grid-template-columns: 1fr; }
+    .figures { grid-template-columns: 1fr 1fr; margin-bottom: 56px; }
+    .figures strong { font-size: 1.6rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="label">Portfolio</p>
+  <h1>Frédéric <span>Prost</span></h1>
+  <p class="headline">Technical Director · CTO · VP Engineering</p>
+  <p class="profile">
+    More than 20 years in video games and real-time 3D on PC, console and mobile,
+    the last six spent directing teams rather than coding. I build and lead the
+    engineering organisations that ship AA games and real-time 3D products, in
+    entertainment and in industry.
+  </p>
+  <div class="contact">
+    <a class="btn" href="https://www.linkedin.com/in/fprost/" target="_blank" rel="noopener">LinkedIn</a>
+    <span>Nice, France · open to relocation · French and English</span>
+  </div>
+</header>
+
+<ul class="figures" aria-label="Key figures">
+  <li><strong>20+</strong><span>years in games and real-time 3D</span></li>
+  <li><strong>50</strong><span>people under my technical authority at peak</span></li>
+  <li><strong>5</strong><span>client projects in 3 years, up to 3 in parallel</span></li>
+  <li><strong>6</strong><span>technical leads reporting directly</span></li>
+  <li><strong>20</strong><span>or so engineers hired across two companies</span></li>
+</ul>
+
+<main>
+  <p class="label">Selected work</p>
+  <h2>Shipped <span>Projects</span></h2>
+  <div class="grid" id="grid"></div>
+  <section class="more">
+    <p class="label">More work</p>
+    <h2>Also <span>Built</span></h2>
+    <div class="grid" id="more"></div>
+  </section>
+  <section class="more">
+    <p class="label">Recommendations</p>
+    <h2>What colleagues <span>say</span></h2>
+    <div class="quotes">
+      <figure>
+        <blockquote>
+          <p>Frédéric found his feet quickly and put better processes in place across the whole production. He is also a manager you can trust, who listens while proposing solutions to push a project in the right direction.</p>
+        </blockquote>
+        <figcaption>
+          <strong>Level Designer</strong>
+          Reported directly to Frédéric
+          <span class="note">Translated from French</span>
+        </figcaption>
+      </figure>
+      <figure>
+        <blockquote>
+          <p>I worked with Frédéric on Fahrenheit (Indigo Prophecy) game, and he did a very good job on the maya tools, and on some low level tasks which was out of his "normal devs".</p>
+          <p>Frédéric is also very easy to work with.</p>
+        </blockquote>
+        <figcaption>
+          <strong>CTO at Quantic Dream</strong>
+          Worked on the same team
+        </figcaption>
+      </figure>
+      <figure>
+        <blockquote>
+          <p>He created the entire 3D engine base on irrLicht with many visual debugs options and dynamic shaders modifications, which allow to observe modifications in real time.</p>
+          <p>When he left, I was responsible of maintaining his 3D work, and I was not disappointed as his work was very clear and easy to understand. His architecture was easy to update, he did a great job!</p>
+        </blockquote>
+        <figcaption>
+          <strong>Founder of TR-Softwares, Principal Engineer at GoPro</strong>
+          Worked on the same team at Anuman Interactive
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Frédéric Prost, Technical Director, Nice, France</p>
+</footer>
+
+</div>
+<script>
+const projects = [
+  {
+    name: "Favorite Space",
+    meta: "Globant · 2022–2026 · Mobile",
+    role: "Technical Director",
+    desc: "3D fan-engagement app made for Sony. Took over a monolithic, blueprint-heavy Unreal codebase documented largely in Japanese, restructured it so a team could work on it in parallel, and built the iOS and Android build pipelines.",
+    tags: ["Unreal Engine", "iOS", "Android", "CI/CD"],
+    image: "img/favorite-space.webp",
+    url: "https://www.sony.com/en/SonyInfo/design/stories/FavoriteSpace/"
+  },
+  {
+    name: "The Watch",
+    meta: "Globant · 2022–2026 · PC",
+    role: "Technical Director",
+    desc: "AA PC game delivered through the Epic Games Store. Technical direction of a production of about 40 people over 18 months, with deterministic multiplayer built on Photon Quantum.",
+    tags: ["Unity", "Photon Quantum", "Epic Games Store"],
+    image: "img/the-watch.jpg",
+    url: "https://www.thewatch.com/"
+  },
+  {
+    name: "The Architect: Paris",
+    meta: "Enodo Games · 2020–2022 · PC",
+    role: "Technical Director",
+    desc: "AA PC game on Steam. Took over a project that had run three years without a technical plan, rebuilt it on Unity DOTS/ECS, and led a team of around 25 through Early Access, launch and a year of live operations.",
+    tags: ["Unity DOTS/ECS", "Steam", "Automated QA"],
+    image: "img/the-architect-paris.jpg",
+    url: "https://store.steampowered.com/app/1525620/The_Architect_Paris/"
+  },
+  {
+    name: "AugmentedPro",
+    meta: "Robocortex · 2015–2020 · PC and tablets",
+    role: "Senior R&D Engineer and Architect",
+    desc: "Industrial augmented reality platform taken from research prototype to an off-the-shelf product. Evaluated by six manufacturers in aerospace and heavy vehicles, where it cut a manual verification step from around 15 minutes to a few seconds.",
+    tags: ["C++", "Unity", "OpenCL", "Vulkan", "Computer vision"],
+    image: "img/augmentedpro.jpg",
+    url: "https://www.augmented-reality.fr/2019/05/presentation-de-la-v2-2-de-augmentedpro-par-robocortex-et-retour-sur-les-usages/"
+  },
+  {
+    name: "SFR TV",
+    meta: "Altran · 2010–2012 · iOS",
+    role: "iOS Developer",
+    desc: "Video catalogue app for SFR built around a 3D navigation interface. Wrote the on-device 3D library in Objective-C and OpenGL ES.",
+    tags: ["Objective-C", "OpenGL ES", "iOS"],
+    image: "img/sfr-tv.webp",
+    url: "https://apps.apple.com/fr/app/sfr-tv/id1470088574"
+  },
+  {
+    name: "NASCAR 07",
+    meta: "Exient · 2005–2006 · Sony PSP",
+    role: "Programmer",
+    desc: "PSP racing game. Ported the particle and animation systems from Xbox to PSP, and implemented platform compliance (TRC) and mid-race saves.",
+    tags: ["C++", "PSP"],
+    image: "img/nascar-07.jpg",
+    url: "https://www.gamespot.com/reviews/nascar-review/1900-6157420/"
+  },
+  {
+    name: "Fahrenheit (Indigo Prophecy)",
+    meta: "Quantic Dream · 2003–2005 · PC, Xbox, PS2",
+    role: "3D and Graphics Tools Programmer",
+    desc: "AA narrative game. Graphical effects, particle system and shaders, plus a render preview built inside Maya for the artists and a DDS-based texture pipeline.",
+    tags: ["C++", "HLSL", "Maya", "Custom engine"],
+    image: "img/fahrenheit.jpg",
+    url: "https://store.steampowered.com/app/312840/Fahrenheit_Indigo_Prophecy_Remastered/"
+  }
+];
+
+const more = [
+  {
+    name: "Menus Master",
+    meta: "Omegame · 2008–2010 · Xbox 360, Wii, iOS",
+    role: "Senior 3D Developer",
+    desc: "Engine-agnostic UI and HUD middleware sold to game studios. Shipped successive versions, ported and optimised its 3D engine to Xbox 360, Wii and iOS, and wrote the shaders and the rendering, video-capture and webcam drivers.",
+    tags: ["C++", "DirectX", "OpenGL ES", "Shaders"],
+    url: "https://www.gamedeveloper.com/game-platforms/product-omegame-releases-omegame-menus-master-2-1"
+  },
+  {
+    name: "D&amp;CO and LiveCAD",
+    meta: "Anuman Interactive · 2006–2008 · PC",
+    role: "3D Developer",
+    desc: "Two 3D interior design and architecture applications. Wrote the full 3D rendering layer from scratch: threaded rendering, mesh-buffer optimisation, ambient occlusion, lighting and shaders.",
+    tags: ["C++", "OpenGL", "DirectX", "HLSL/GLSL"],
+    url: "https://www.cdiscount.com/informatique/logiciels-informatique/d-co-votre-decorateur-d-interieur-3d-pc-dvd-rom/f-1070725-3700455820587.html"
+  },
+  {
+    name: "Hospital robot fleet supervision",
+    meta: "Robosoft · 2012–2013 · PC",
+    role: "GUI Developer",
+    desc: "Interfaces used to monitor and control fleets of autonomous transport robots in hospitals, deployed and configured onsite.",
+    tags: ["C++", "DirectX", ".NET/C#"]
+  },
+  {
+    name: "3D replay analysis for football coaches",
+    status: "Not released",
+    meta: "Globant · 2022–2026 · PC and Mac",
+    role: "Technical Director",
+    desc: "3D replay analysis software for professional football coaches, built with a team of 7 developers and 4 artists.",
+    tags: ["Unreal Engine", "PC", "Mac"]
+  }
+];
+
+document.getElementById('more').innerHTML = more.map(p => `
+  <article class="card">
+    <div class="body">
+      <p class="meta">${p.meta}</p>
+      <h3 class="project-name">${p.name}${p.status ? `<span class="status">${p.status}</span>` : ''}</h3>
+      <p class="role">${p.role}</p>
+      <p class="desc">${p.desc}</p>
+      <ul class="tags${p.url ? '' : ' last'}">${p.tags.map(t => `<li>${t}</li>`).join('')}</ul>
+      ${p.url ? `<a class="btn" href="${p.url}" target="_blank" rel="noopener" aria-label="View more details about ${p.name}">
+        View more details
+        <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+          <path d="M1 9L9 1M9 1H3M9 1V7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+      </a>` : ''}
+    </div>
+  </article>
+`).join('');
+
+const grid = document.getElementById('grid');
+
+grid.innerHTML = projects.map(p => `
+  <article class="card">
+    <div class="thumb"><img src="${p.image}" alt="${p.name}" loading="lazy"/></div>
+    <div class="body">
+      <p class="meta">${p.meta}</p>
+      <h3 class="project-name">${p.name}</h3>
+      <p class="role">${p.role}</p>
+      <p class="desc">${p.desc}</p>
+      <ul class="tags">${p.tags.map(t => `<li>${t}</li>`).join('')}</ul>
+      <a class="btn" href="${p.url}" target="_blank" rel="noopener" aria-label="View more details about ${p.name}">
+        View more details
+        <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+          <path d="M1 9L9 1M9 1H3M9 1V7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+      </a>
+    </div>
+  </article>
+`).join('');
+</script>
+
+</body>
+</html>
